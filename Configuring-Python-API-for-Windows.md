@@ -1,5 +1,5 @@
 
-# Installation instructions:
+# Installation Instructions:
 ## 1. Preliminary steps
 #### Install Ubuntu 20.04 from the Microsoft store
 https://www.microsoft.com/store/productId/9N6SVWS3RX71
@@ -9,6 +9,9 @@ https://pbpython.com/wsl-python.html
 
 #### You will probably want to set up VS Code within Ubuntu 20.04
 https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode
+
+
+
 
 ## 2. Install necessary libraries
 Run these in Ubuntu:
@@ -42,9 +45,11 @@ When you run that, depending on what folder you are in, you will probably get on
 2. Module 'uhd' has no attribute 'usrp'
 ![no attribute usrp](https://user-images.githubusercontent.com/99163918/170548388-51a8d6cf-dfd6-4aa5-83c3-2004886a3c92.png)
 
- ## 3. Fixing path issues 
-(If you didn't get either of the previous errors you may be able to skip this step)
 
+
+
+ ## 3. Fix path issues 
+(If you didn't get either of the previous errors you may be able to skip this step)
 
 What's going on is that the installation guide installs the module in a nonstandard location and python can't find the files. The installer also placed a 'uhd' folder in your home directory so if python is run while you are there, it will find the uhd folder, but not the files it expects to find inside of it. 
 
@@ -63,6 +68,9 @@ There will be another error, but this time it should say "No devices found".
 ![Empty device](https://user-images.githubusercontent.com/99163918/170550195-1a950ca4-4c17-403d-95bc-fdca83825c7f.png)
 
 At this point, the pathing is should be correct. The error comes because Ubuntu doesn't have access to the USB ports of our computer.
+
+
+
 
 ## 4. Attaching USB ports to Ubuntu 
 You will want to connect the radio to your computer if you haven't already.
