@@ -1,3 +1,4 @@
+
 # Installation instructions:
 ## 1. Preliminary steps
 #### Install Ubuntu 20.04 from the Microsoft store
@@ -29,15 +30,20 @@ It will take a long time
 In theory, the process should be done. You can test to see if it worked by running this in Ubuntu:
 ```
 python3
-import uhd
+![no module uhd](https://user-images.githubusercontent.com/99163918/170547716-7b377749-bdd2-40c5-be42-d7f474959441.png)
 usrp = uhd.usrp.MultiUSRP()
 samples = usrp.recv_num_samps(10000, 100e6, 1e6, [0], 50)
 print(samples[0:10])
 ```
 None of us found success at this point.
-if you run that, depending on what folder you are in, you will probably an error saying either "no module 'uhd' found" or "module uhd has no attribute 'usrp'"
+if you run that, depending on what folder you are in, you will probably get one of two errors
+1. No module named 'uhd'  
+![no module uhd](https://user-images.githubusercontent.com/99163918/170547771-0dcbe0ca-928c-4800-9d2b-0307a8e79476.png)
 
- 
+2. Module 'uhd' has no attribute 'usrp'
+![no attribute usrp](https://user-images.githubusercontent.com/99163918/170548388-51a8d6cf-dfd6-4aa5-83c3-2004886a3c92.png)
+
+ ## 3. Fixing path issues (If you didn't get either of the previous errors you may be able to skip this step)
 
 
 
