@@ -1,7 +1,24 @@
 # Installation instructions:
-1. Install Ubuntu 20.04
-- found in the Microsoft store. 
+## 1. Preliminary steps
+- Install Ubuntu 20.04 from the Microsoft store. 
 https://www.microsoft.com/store/productId/9N6SVWS3RX71
+- Install python (we used python 3.8)
+## 2. Install necessary libraries
+Run these in Ubuntu:
+```
+sudo apt-get install git cmake libboost-all-dev libusb-1.0-0-dev python3-docutils python3-mako python3-numpy python3-requests python3-ruamel.yaml python3-setuptools build-essential
+cd ~
+git clone https://github.com/EttusResearch/uhd.git
+cd uhd/host
+mkdir build
+cd build
+cmake -DENABLE_TESTS=OFF -DENABLE_C_API=OFF -DENABLE_MANUAL=OFF ..
+make -j8
+sudo make install
+sudo ldconfig
+```
+It will take a long time
+
 
 
 
