@@ -24,8 +24,7 @@ make -j8
 sudo make install
 sudo ldconfig
 ```
-It will take a long time
-
+It will take a long time.
 
 In theory, the process should be done. You can test to see if it worked by running this in Ubuntu:
 ```
@@ -36,7 +35,7 @@ samples = usrp.recv_num_samps(10000, 100e6, 1e6, [0], 50)
 print(samples[0:10])
 ```
 None of us found success at this point.
-if you run that, depending on what folder you are in, you will probably get one of two errors
+When you run that, depending on what folder you are in, you will probably get one of two errors:
 1. No module named 'uhd'  
 ![no module uhd](https://user-images.githubusercontent.com/99163918/170547771-0dcbe0ca-928c-4800-9d2b-0307a8e79476.png)
 
@@ -44,7 +43,57 @@ if you run that, depending on what folder you are in, you will probably get one 
 ![no attribute usrp](https://user-images.githubusercontent.com/99163918/170548388-51a8d6cf-dfd6-4aa5-83c3-2004886a3c92.png)
 
  ## 3. Fixing path issues (If you didn't get either of the previous errors you may be able to skip this step)
+What's going on is that the installation guide installs the module in a nonstandard location and python can't find the files. The installer also placed a 'uhd' folder in your home directory so if python is run while you are there, it will find the uhd folder, but not the files it expects to find inside of it. 
 
+To fix this, when you run the python API, you need to include a few lines of code that tell it where to find the module. 
+Try running this code in Ubuntu:
+
+```
+python3
+import sys
+sys.path.insert(0, "/usr/local/lib/python3.8/site-packages")
+import uhd
+usrp = uhd.usrp.MultiUSRP()
+```
+
+There will be another error, but this time it should say "No devices found".
+![Empty device](https://user-images.githubusercontent.com/99163918/170550195-1a950ca4-4c17-403d-95bc-fdca83825c7f.png)
+
+At this point, the pathing is should be correct. The error comes because Ubuntu doesn't have access to the USB ports of our computer.
+
+## 4. Attaching USB ports to Ubuntu (You will want to connect the radio to your computer if you haven't already.)
+Download and run the .msi file found at https://github.com/dorssel/usbipd-win/releases
+
+Then, run these commands in Ubuntu:
+```
+sudo apt install linux-tools-virtual hwdata
+sudo update-alternatives --install /usr/local/bin/usbip usbip /usr/lib/linux-tools/*/usbip 20
+```
+
+In some instances we got an error when running the second one.
+
+Running this instead seemed to fix the problem
+`sudo update-alternatives --install "/usr/local/bin/usbip" "usbip" "/usr\lib\linux-tools\5.4.0-77-generic\usbipd" 20`
+
+To attach the USB drive, open Windows Powershell as an administrator and run 
+
+`usbipd wsl list`
+
+This should display a list of all devices connected to your computer with a BUSID for each device
+![usb wsl list](https://user-images.githubusercontent.com/99163918/170554386-56a56c89-5e54-4113-9c21-516312288120.png)
+
+To attach the radio, find the "Ettus" device, note the busid, and run:
+
+`usbipd wsl attach --busid <busid>`
+
+![usb attatch](https://user-images.githubusercontent.com/99163918/170554825-c6280f0c-892a-4537-8b3b-96e20629fb71.png)
+
+You can check to see if it worked by running `lsusb` in Ubuntu. If it worked, you should see an "Ettus" device listed.
+![attached drive](https://user-images.githubusercontent.com/99163918/170555391-93807a3b-42a1-4b9b-9fb4-3e963413a5e2.png)
+
+To detach a drive, simply run `usbipd wsl detach --busid <busid>` in the administrator Powershell window
+
+You will need to attach and detach your USB port _every time_ you connect to the radio
 
 
 
