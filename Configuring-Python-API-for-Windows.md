@@ -112,5 +112,11 @@ You will need to attach and detach your USB port _every time_ you connect to the
 
 
 
+## 5. Other issues
+Describe problems with sudo not finding things and how to build a 
+uhd_params.py doc
+
+
+
 ## Reference site:
 https://pysdr.org/content/usrp.html
