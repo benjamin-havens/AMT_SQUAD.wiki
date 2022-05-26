@@ -1,8 +1,14 @@
 # Installation instructions:
 ## 1. Preliminary steps
-- Install Ubuntu 20.04 from the Microsoft store. 
+#### Install Ubuntu 20.04 from the Microsoft store
 https://www.microsoft.com/store/productId/9N6SVWS3RX71
-- Install python (we used python 3.8)
+
+#### Install python within Ubuntu 20.04 (we used python 3.8)
+https://pbpython.com/wsl-python.html
+
+#### You will probably want to set up VS Code within Ubuntu 20.04
+https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode
+
 ## 2. Install necessary libraries
 Run these in Ubuntu:
 ```
