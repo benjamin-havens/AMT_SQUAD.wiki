@@ -26,6 +26,19 @@ sudo ldconfig
 It will take a long time
 
 
+In theory, the process should be done. You can test to see if it worked by running this in Ubuntu:
+```
+python3
+import uhd
+usrp = uhd.usrp.MultiUSRP()
+samples = usrp.recv_num_samps(10000, 100e6, 1e6, [0], 50)
+print(samples[0:10])
+```
+None of us found success at this point.
+if you run that, depending on what folder you are in, you will probably an error saying either "no module 'uhd' found" or "module uhd has no attribute 'usrp'"
+
+ 
+
 
 
 
