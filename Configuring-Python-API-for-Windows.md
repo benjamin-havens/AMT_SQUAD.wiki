@@ -64,6 +64,16 @@ import uhd
 usrp = uhd.usrp.MultiUSRP()
 ```
 
+This time an error should occur showing that the images for the fpga in the device have not been installed. The path to the images downloader python script should be given to you in the error message. The path should look something along the lines of this: /home/user.name/uhd/host/utils/uhd_images_downloader.py
+
+You should then run this command in Ubuntu:
+
+```
+python3 /home/user.name/uhd/host/utils/uhd_images_downloader.py
+```
+
+Remember to replace the path with the one given in the error message. If this doesn't work, trying adding sudo before the command and running it again.
+
 There will be another error, but this time it should say "No devices found".
 ![Empty device](https://user-images.githubusercontent.com/99163918/170550195-1a950ca4-4c17-403d-95bc-fdca83825c7f.png)
 
