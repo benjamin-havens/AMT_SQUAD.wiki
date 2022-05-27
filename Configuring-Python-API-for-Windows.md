@@ -34,7 +34,6 @@ In theory, the process should be done. You can test to see if it worked by runni
 2.2
 ```
 python3
-![no module uhd](https://user-images.githubusercontent.com/99163918/170547716-7b377749-bdd2-40c5-be42-d7f474959441.png)
 usrp = uhd.usrp.MultiUSRP()
 samples = usrp.recv_num_samps(10000, 100e6, 1e6, [0], 50)
 print(samples[0:10])
@@ -81,7 +80,7 @@ Remember to replace the path with the one given in the error message. If this do
 If you try running code block 3.a again there will be another error, but this time it should say "No devices found".
 ![Empty device](https://user-images.githubusercontent.com/99163918/170550195-1a950ca4-4c17-403d-95bc-fdca83825c7f.png)
 
-At this point, the pathing is should be correct. The error comes because Ubuntu doesn't have access to the USB ports of our computer.
+At this point, the path should be correct. The error comes because Ubuntu doesn't have access to the USB ports of our computer.
 
 
 
@@ -93,6 +92,7 @@ You will want to connect the radio to your computer if you haven't already.
 Download and run the .msi file found at https://github.com/dorssel/usbipd-win/releases
 
 Then, run these commands in Ubuntu:
+4.1
 ```
 sudo apt install linux-tools-virtual hwdata
 sudo update-alternatives --install /usr/local/bin/usbip usbip /usr/lib/linux-tools/*/usbip 20
@@ -101,17 +101,18 @@ sudo update-alternatives --install /usr/local/bin/usbip usbip /usr/lib/linux-too
 In some instances we got an error when running the second one.
 
 Running this instead seemed to fix the problem
+4.2
 `sudo update-alternatives --install "/usr/local/bin/usbip" "usbip" "/usr\lib\linux-tools\5.4.0-77-generic\usbipd" 20`
 
 To attach the USB drive, open Windows Powershell as an administrator and run 
-
+4.3
 `usbipd wsl list`
 
 This should display a list of all devices connected to your computer with a BUSID for each device
 ![usb wsl list](https://user-images.githubusercontent.com/99163918/170554386-56a56c89-5e54-4113-9c21-516312288120.png)
 
 To attach the radio, find the "Ettus" device, note the busid, and run:
-
+4.4
 `usbipd wsl attach --busid <busid>`
 
 ![usb attatch](https://user-images.githubusercontent.com/99163918/170554825-c6280f0c-892a-4537-8b3b-96e20629fb71.png)
