@@ -18,7 +18,7 @@ Run these in Ubuntu:
 
 2.1
 ```
-sudo apt-get install git cmake libboost-all-dev libusb-1.0-0-dev python3-docutils python3-mako python3-numpy python3-requests python3-ruamel.yaml python3-setuptools build-essential
+sudo apt-get install git cmake libboost-all-dev libusb-1.0-0-dev python3-docutils python3-mako python3-numpy python3-requests python3-ruamel.yaml python3-setuptools python3-matplotlib build-essential
 cd ~
 git clone https://github.com/EttusResearch/uhd.git
 cd uhd/host
@@ -77,9 +77,9 @@ You should then run this command in Ubuntu:
 python3 /home/user.name/uhd/host/utils/uhd_images_downloader.py
 ```
 
-Remember to replace the path with the one given in the error message. If this doesn't work, trying adding sudo before the command and running it again.
+Remember to replace the path with the one given in the error message. If this doesn't work, trying adding `sudo` before the command and running it again.
 
-If you try running code block 3.a again there will be another error, but this time it should say "No devices found".
+If you try running code block 3.1 again there will be another error, but this time it should say "No devices found".
 ![Empty device](https://user-images.githubusercontent.com/99163918/170550195-1a950ca4-4c17-403d-95bc-fdca83825c7f.png)
 
 At this point, the path should be correct. The error comes because Ubuntu doesn't have access to the USB ports of our computer.
@@ -132,9 +132,12 @@ You will need to attach and detach your USB port _every time_ you connect to the
 
 
 
-## 5. Other issues
-Describe problems with sudo not finding things and how to build a 
-uhd_params.py doc
+## 5. Finally Transmitting and Receiving through the Python API
+When using the transmit and receive python scripts in this repository, you'll notice they begin by importing a path from uhd_params. Since this path is different for everyone, we have added this file to the .gitignore file. You will now have to create your own uhd_params.py file and create a variable named path_to_uhd_module with the value being the path you used for code block 3.1.
+
+Running the transmit or receive python script now, you should receive an error saying that there are still no devices found. This is because Ubuntu needs to recognize you as root to access the ports even if they're attached. To fix this you run `sudo !!` to run the previous command as root.
+
+Ubuntu seems to run a different python and sees packages differently; this is why you had run the `sudo` command before installing the python packages at the beginning. If your program doesn't recognize your installed packages (such as matplotlib and numpy), try running `sudo pip3 install matplotlib numpy` so that they are installed as root and accessed by your root python.
 
 
 
