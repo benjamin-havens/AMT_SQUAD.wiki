@@ -15,6 +15,7 @@ https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode
 
 ## 2. Install necessary libraries
 Run these in Ubuntu:
+2.1
 ```
 sudo apt-get install git cmake libboost-all-dev libusb-1.0-0-dev python3-docutils python3-mako python3-numpy python3-requests python3-ruamel.yaml python3-setuptools build-essential
 cd ~
@@ -30,6 +31,7 @@ sudo ldconfig
 It will take a long time.
 
 In theory, the process should be done. You can test to see if it worked by running this in Ubuntu:
+2.2
 ```
 python3
 ![no module uhd](https://user-images.githubusercontent.com/99163918/170547716-7b377749-bdd2-40c5-be42-d7f474959441.png)
@@ -56,7 +58,7 @@ What's going on is that the installation guide installs the module in a nonstand
 To fix this, when you run the python API, you need to include a few lines of code that tell it where to find the module. 
 Try running this code in Ubuntu:
 
-a)
+3.1
 ```
 python3
 import sys
@@ -69,7 +71,7 @@ This time an error should occur showing that the images for the fpga in the devi
 
 You should then run this command in Ubuntu:
 
-b)
+3.2
 ```
 python3 /home/user.name/uhd/host/utils/uhd_images_downloader.py
 ```
