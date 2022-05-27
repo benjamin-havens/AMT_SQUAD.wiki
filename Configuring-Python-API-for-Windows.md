@@ -16,7 +16,8 @@ https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode
 ## 2. Install necessary libraries
 Run these in Ubuntu:
 
-2.1```
+2.1
+```
 sudo apt-get install git cmake libboost-all-dev libusb-1.0-0-dev python3-docutils python3-mako python3-numpy python3-requests python3-ruamel.yaml python3-setuptools build-essential
 cd ~
 git clone https://github.com/EttusResearch/uhd.git
@@ -31,6 +32,7 @@ sudo ldconfig
 It will take a long time.
 
 In theory, the process should be done. You can test to see if it worked by running this in Ubuntu:
+
 2.2
 ```
 python3
@@ -92,6 +94,7 @@ You will want to connect the radio to your computer if you haven't already.
 Download and run the .msi file found at https://github.com/dorssel/usbipd-win/releases
 
 Then, run these commands in Ubuntu:
+
 4.1
 ```
 sudo apt install linux-tools-virtual hwdata
@@ -105,6 +108,7 @@ Running this instead seemed to fix the problem
 `sudo update-alternatives --install "/usr/local/bin/usbip" "usbip" "/usr\lib\linux-tools\5.4.0-77-generic\usbipd" 20`
 
 To attach the USB drive, open Windows Powershell as an administrator and run 
+
 4.3
 `usbipd wsl list`
 
@@ -112,6 +116,7 @@ This should display a list of all devices connected to your computer with a BUSI
 ![usb wsl list](https://user-images.githubusercontent.com/99163918/170554386-56a56c89-5e54-4113-9c21-516312288120.png)
 
 To attach the radio, find the "Ettus" device, note the busid, and run:
+
 4.4
 `usbipd wsl attach --busid <busid>`
 
