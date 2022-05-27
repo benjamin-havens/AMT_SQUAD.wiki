@@ -56,6 +56,7 @@ What's going on is that the installation guide installs the module in a nonstand
 To fix this, when you run the python API, you need to include a few lines of code that tell it where to find the module. 
 Try running this code in Ubuntu:
 
+a)
 ```
 python3
 import sys
@@ -68,13 +69,14 @@ This time an error should occur showing that the images for the fpga in the devi
 
 You should then run this command in Ubuntu:
 
+b)
 ```
 python3 /home/user.name/uhd/host/utils/uhd_images_downloader.py
 ```
 
 Remember to replace the path with the one given in the error message. If this doesn't work, trying adding sudo before the command and running it again.
 
-There will be another error, but this time it should say "No devices found".
+If you try running code block 3.a again there will be another error, but this time it should say "No devices found".
 ![Empty device](https://user-images.githubusercontent.com/99163918/170550195-1a950ca4-4c17-403d-95bc-fdca83825c7f.png)
 
 At this point, the pathing is should be correct. The error comes because Ubuntu doesn't have access to the USB ports of our computer.
