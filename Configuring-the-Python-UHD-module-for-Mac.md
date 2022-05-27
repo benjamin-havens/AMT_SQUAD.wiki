@@ -1,5 +1,5 @@
 # Note:
-This is a fairly ad hoc guide. Some steps may not be necessary. Others may not be well-described. There are likely more efficient ways to do what we did. Use with discretion.# 
+This is a fairly ad hoc guide. Some steps may not be necessary. Others may not be well-described. There are likely more efficient ways to do what we did. Use with discretion.
 # Preliminary steps
 **Install Python** <br>
 We used python 3.9. <br>
@@ -17,6 +17,10 @@ When running the command `make -j8`, it is possible too much memory will be used
 Once you have run the command `make install` from the tutorials, in theory you are done. This was not our experience; it seemed configuration issues with python and non-standard installation locations were the problem. You can test this by running python3 in the shell and trying <br>
 `import uhd` <br>
 `radio = uhd.usrp.MultiUSRP()` <br>
-will reveal the issue. <br>
+This will reveal the issue. <br>
 **Possible solutions:** <br>
-First, since the command line interface is installed in the `~` directory, running python from the home directory will find that folder when importing uhd rather than the homonymous package directory located somewhere in your python site packages folders. You can fix this (in an admittedly hacky way) by inserting the location the package was installed in into the first part of `sys.path`.
+First, since the command line interface is installed in the `~` directory, running python from the home directory will find that folder when importing uhd rather than the homonymous package directory located somewhere in your python site packages folders. You can fix this (in an admittedly hacky way) by inserting the location the package was installed in into the first part of `sys.path`, like so: <br>
+`import sys` <br>
+`sys.path.insert(0, "/path/to/module")` <br>
+There is definitely a permanent way to do this, but we didn't look into it. <br>
+Second, the library will possibly not be fully loaded. This could have something to do with the Python installation. For us, , running the module's `__init__.py` file as importing does resulted in an error: 'Could not find libpython.dylib'. We found that file for our installation using the `find / -type f -name libpython` command in the shell and choosing the appropriate file (because Python was installed via brew, this was in the Cellar). We then used `ln -s <path to dylib> <path to one of the places the error said it was looking for it> to place a symbolic link the interpreter could follow when running the import.
