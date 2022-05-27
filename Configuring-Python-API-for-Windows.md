@@ -139,6 +139,15 @@ Running the transmit or receive python script now, you should receive an error s
 
 Ubuntu seems to run a different python and sees packages differently; this is why you had run the `sudo` command before installing the python packages at the beginning. If your program doesn't recognize your installed packages (such as matplotlib and numpy), try running `sudo pip3 install matplotlib numpy` so that they are installed as root and accessed by your root python.
 
+Another issue we ran into a few times was VS Code selecting the wrong python interpreter. This problem generally created an error stating that there is no module 'matplotlib'. To view/change the python interpreter VS Code is using:
+
+1. press F1
+
+2. type python select interpreter
+
+3. Select the interpreter that matches the version of python you have been using
+
+![python interpreter](https://user-images.githubusercontent.com/99163918/170791440-173bfcbb-4d1c-49df-80b8-35ee6cc920d3.png)
 
 
 ## Reference site:
