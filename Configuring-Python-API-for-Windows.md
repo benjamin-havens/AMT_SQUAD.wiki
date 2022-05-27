@@ -15,8 +15,8 @@ https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode
 
 ## 2. Install necessary libraries
 Run these in Ubuntu:
-2.1
-```
+
+2.1```
 sudo apt-get install git cmake libboost-all-dev libusb-1.0-0-dev python3-docutils python3-mako python3-numpy python3-requests python3-ruamel.yaml python3-setuptools build-essential
 cd ~
 git clone https://github.com/EttusResearch/uhd.git
