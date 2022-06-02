@@ -150,5 +150,21 @@ Another issue we ran into a few times was VS Code selecting the wrong python int
 ![python interpreter](https://user-images.githubusercontent.com/99163918/170791440-173bfcbb-4d1c-49df-80b8-35ee6cc920d3.png)
 
 
+
+## 6. Setting Up Gnu Radio Companion (Optional)
+Using the gnu radio companion simplifies the process of transmitting signals and it wasn't particularly difficult to install.
+To do so, run the following lines of code in Ubuntu:
+6.1
+```
+sudo add-apt-repository ppa:gnuradio/gnuradio-releases-3.9
+sudo apt-get update
+sudo apt-get install gnuradio python3-packaging
+```
+We also had to run an image downloader, I'm not sure if these commands take care of that or not.
+
+After doing so, you can launch the gui by running `sudo gnuradio-companion`
+
+
+
 ## Reference site:
 https://pysdr.org/content/usrp.html
