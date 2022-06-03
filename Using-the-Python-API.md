@@ -16,4 +16,5 @@ We then create a `MultiUSRP()` object and call `send_waveform` on it.
 # Using our code
 We made a few changes to the module code itself. They are minute, but allow, at the moment: <br>
 * receiving with different gains on the two channels <br>
+
 To be able to use our `receive.py`, you must make the same changes. They are on line 44 and 102 of `multi_usrp.py` in the `~/uhd/host/python` folder. Change line 44 to read `gain=[10, 10],` rather than `gain=10,`. Change line 102 to read `super(MultiUSRP, self).set_rx_gain(gain[chan], chan)` rather than `super(MultiUSRP, self).set_rx_gain(gain, chan)`. Once this is done, the two channels can have different gains when receiving.
