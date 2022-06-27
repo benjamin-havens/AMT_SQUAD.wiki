@@ -100,20 +100,20 @@ N0ML10b = [];
 BERML10b = [];
 
 % This is for wo_hc/20a.mat
-N0ML20a = [];
-BERML20a = [];
+N0ML20a = [28 27 26 25 24 23];
+BERML20a = [.01203 .005327 .00202 .000601 .0001489 2.18e-5];
 
 % This is for wo_hc/20b.mat
-N0ML20b = [];
-BERML20b = [];
+N0ML20b = [28 27 26 25 24 23];
+BERML20b = [.009732 .004309 .001543 .0004347 9.855e-5 1.508e-5];
 
 % This is for wo_hc/30a.mat
-N0ML30a = [];
-BERML30a = [];
+N0ML30a = [28 27 26 25 24 23];
+BERML30a = [.01705 .008261 .00321 .001129 .0002883 6.391e-5];
 
 % This is for wo_hc/30b.mat
-N0ML30b = [];
-BERML30b = [];
+N0ML30b = [28 27 26 25 24];
+BERML30b = [.01475 .007352 .003013 .0009528 .0002628];
 
 % This is for wo_hc/40a.mat
 N0ML40a = [];
