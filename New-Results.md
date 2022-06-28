@@ -16,16 +16,16 @@ N0MRC10b = [];
 BERMRC10b = [];
 
 % This is for with_hc/20a.mat
-N0MRC20a = [];
-BERMRC20a = [];
+N0MRC20a = [23 24 25 26 27 28];
+BERMRC20a = [2.355e-5 1.41e-4 6.0e-4 1.87e-3 5.31e-3 1.26e-2];
 
 % This is for with_hc/20b.mat
-N0MRC20b = [];
-BERMRC20b = [];
+N0MRC20b = [23 24 25 26 27 28];
+BERMRC20b = [4.28e-5 1.94e-4 7.68e-4 2.41e-3 6.44e-3 1.43e-2];
 
 % This is for with_hc/30a.mat
-N0MRC30a = [];
-BERMRC30a = [];
+N0MRC30a = [23 24 25 26 27 28];
+BERMRC30a = [3.46e-5 1.68e-4 7.81e-4 2.22e-3 6.18e-3 1.35e-2];
 
 % This is for with_hc/30b.mat
 N0MRC30b = [];
