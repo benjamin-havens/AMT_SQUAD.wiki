@@ -133,16 +133,16 @@ N0ML50b = [];
 BERML50b = [];
 
 % This is for wo_hc/60a.mat
-N0ML60a = [];
-BERML60a = [];
+N0ML60a = [26 25 24 23 23 21 20];
+BERML60a = [0.02192 0.0107 0.004636 0.001631 0.0004673 0.0001096];
 
 % This is for wo_hc/60b.mat
 N0ML60b = [];
 BERML60b = [];
 
 % This is for wo_hc/70a.mat
-N0ML70a = [];
-BERML70a = [];
+N0ML70a = [26 25 24 23 22 21 ];
+BERML70a = [0.01983 0.009655 0.003979 0.001446 0.0003864 8.758e-5];
 
 % This is for wo_hc/70b.mat
 N0ML70b = [];
