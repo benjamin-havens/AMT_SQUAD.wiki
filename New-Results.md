@@ -149,18 +149,21 @@ N0ML70b = [];
 BERML70b = [];
 
 % This is for wo_hc/80a.mat
-N0ML80a = [];
-BERML80a = [];
+N0ML80a = [26 25 24 23 22 21];
+BERML80a = [0.0186 0.00848 0.003525 0.00192 0.0003253 6.526e-5];
 
 % This is for wo_hc/80b.mat
 N0ML80b = [];
 BERML80b = [];
 
 % This is for wo_hc/90a.mat
-N0ML90a = [];
-BERML90a = [];
+N0ML90a = [26 25 24 23 22 21];
+BERML90a = [0.01151 0.004927 0.001775
+0.0005332 0.0001314 2.275e-5];
 
 % This is for wo_hc/90b.mat
-N0ML90b = [];
-BERML90b = [];
+N0ML90b = [27 26 25 24 23 22];
+BERML90b = [0.01672
+ 0.007438 0.003006 0.001013 0.0002559 5.21e-5
+];
 
