@@ -1,15 +1,16 @@
 
 % This is for with_hc/0a.mat
-N0MRC0a = [];
-BERMRC0a = [];
+% errors = [508 876 1200 1532 2944 3308 3248]
+N0MRC0a = [24 25 26 27 28 29 30];
+BERMRC0a = [7.02e-5 3.45e-4 1.2e-3 3.8e-3 8.9e-3 1.9e-2 4.1e-2];
 
 % This is for with_hc/0b.mat
-N0MRC0b = [];
-BERMRC0b = [];
+N0MRC0b = [24 25 26 27 28 29 30];
+BERMRC0b = [6.8e-5 2.85e-4 1.1e-3 3.4e-3 8.1e-3 1.8e-2 3.8e-2];
 
 % This is for with_hc/10a.mat
-N0MRC10a = [];
-BERMRC10a = [];
+N0MRC10a = [23 24 25 26 27 28 29];
+BERMRC10a = [4.2e-5 2.4e-4 8.6e-4 2.4e-3 7.2e-3 1.5e-2 3.4e-2];
 
 % This is for with_hc/10b.mat
 N0MRC10b = [];
