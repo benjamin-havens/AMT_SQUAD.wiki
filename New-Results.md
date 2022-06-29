@@ -49,24 +49,24 @@ N0MRC50b = [];
 BERMRC50b = [];
 
 % This is for with_hc/60a.mat
-N0MRC60a = [];
-BERMRC60a = [];
+N0MRC60a = [21 22 23 24 25 26];
+BERMRC60a = [4.647e-5 2.239e-4 8.81e-4 2.765e-3 7.083e-3 1.533e-2];
 
 % This is for with_hc/60b.mat
-N0MRC60b = [];
-BERMRC60b = [];
+N0MRC60b = [21 22 23 24 25 26];
+BERMRC60b = [4.658e-5 2.615e-4 9.829e-4 2.885e-3 7.493e-3 1.636e-2];
 
 % This is for with_hc/70a.mat
-N0MRC70a = [];
-BERMRC70a = [];
+N0MRC70a = [21 22 23 24 25 26];
+BERMRC70a = [3.586e-5 1.811e-4 7.445e-4 2.38e-3 6.133e-3 1.432e-2]];
 
 % This is for with_hc/70b.mat
-N0MRC70b = [];
-BERMRC70b = [];
+N0MRC70b = [21 22 23 24 25 26];
+BERMRC70b = [4.608e-5 2.36e-4 9.204e-4 2.812e-3 7.326e-3 1.657e-2];
 
 % This is for with_hc/80a.mat
-N0MRC80a = [];
-BERMRC80a = [];
+N0MRC80a = [21 22 23 24 25 26];
+BERMRC80a = [6.051e-5 2.859e-4 1.089e-3 3.246e-3 8.188e-3 1.738e-2];
 
 % This is for with_hc/80b.mat
 N0MRC80b = [20 21 22 23 24 25 26];
@@ -74,7 +74,7 @@ BERMRC80b = [8.975e-6 5.306e-5 2.878e-4 1.023e-3 3.054e-3 7.687e-3 1.661e-2];
 
 % This is for with_hc/90a.mat
 N0MRC90a = [20 21 22 23 24 25 26];
-BERMRC90a = [1.174 e-6 1.455e-5 8.301e-5 4.067e-4 1.478e-3 4.061e-3 1.007e-2];
+BERMRC90a = [1.174e-6 1.455e-5 8.301e-5 4.067e-4 1.478e-3 4.061e-3 1.007e-2];
 
 % This is for with_hc/90b.mat
 N0MRC90b = [21 22 23 24 25 26];
