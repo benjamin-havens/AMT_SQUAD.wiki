@@ -166,3 +166,56 @@ BERML90b = [0.01672
  0.007438 0.003006 0.001013 0.0002559 5.21e-5
 ];
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% RESULTS W/O HC USING MRC %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% This is for wo_hc/0a.mat
+errors =  [370    580    1340   2222   2960   4512   5342];
+N0MRC0a =  [24     25     26     27     28     29     30];
+BERMRC0a = [7.1e-5 3.3e-4 1.2e-3 3.6e-3 8.7e-3 1.8e-2 3.4e-2];
+
+% This is for wo_hc/10a.mat
+errors =   [326    584    954    1616   1988   2574   3292   3226];
+N0MRC10a =  [23     24     25     26     27     28     29     30];
+BERMRC10a = [2.2e-5 1.1e-4 5.2e-4 1.8e-3 4.7e-3 1.1e-2 2.6e-2 4.4e-2];
+
+% This is for wo_hc/20a.mat
+errors =  [];
+N0MRC0a =  [];
+BERMRC0a = [];
+
+% This is for wo_hc/30a.mat
+errors =   [];
+N0MRC10a =  [];
+BERMRC10a = [];
+
+% This is for wo_hc/40a.mat
+errors =  [];
+N0MRC0a =  [];
+BERMRC0a = [];
+
+% This is for wo_hc/50a.mat
+errors =   [];
+N0MRC10a =  [];
+BERMRC10a = [];
+
+% This is for wo_hc/60a.mat
+errors =  [];
+N0MRC0a =  [];
+BERMRC0a = [];
+
+% This is for wo_hc/70a.mat
+errors =   [];
+N0MRC10a =  [];
+BERMRC10a = [];
+
+% This is for wo_hc/80a.mat
+errors =  [];
+N0MRC0a =  [];
+BERMRC0a = [];
+
+% This is for wo_hc/90a.mat
+errors =   [];
+N0MRC10a =  [];
+BERMRC10a = [];
