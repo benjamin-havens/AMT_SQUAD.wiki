@@ -191,31 +191,31 @@ N0MRC10a =  [];
 BERMRC10a = [];
 
 % This is for wo_hc/40a.mat
-errors =  [];
-N0MRC0a =  [];
-BERMRC0a = [];
+errors =  [4528 3080 3646 1078 1342 646];
+N0MRC0a =  [27 26 25 24 23 22];
+BERMRC0a = [0.01383 0.006067 0.002381 0.0006866 0.0001835 3.2e-5];
 
 % This is for wo_hc/50a.mat
-errors =   [];
-N0MRC10a =  [];
-BERMRC10a = [];
+errors =   [1.552e4 8066 2690 2010 966 650];
+N0MRC10a =  [27 26 25 24 23 22];
+BERMRC10a = [0.01458 0.006513 0.002484 0.0007881 0.0001893 3.674e-5];
 
 % This is for wo_hc/60a.mat
-errors =  [];
-N0MRC0a =  [];
-BERMRC0a = [];
+errors =  [1.057e4 2.17e4 4080 2322 868 330 **];
+N0MRC0a =  [26 25 24 23 22 21 20];
+BERMRC0a = [0.02568 0.01294 0.005615 0.002161 0.0006595 0.0001766 **];
 
 % This is for wo_hc/70a.mat
-errors =   [];
-N0MRC10a =  [];
-BERMRC10a = [];
+errors =   [** 1924 2120 734 **];
+N0MRC10a =  [24 23 22 21 20];
+BERMRC10a = [** 2.1e-3 0.0006457 0.0001574 **];
 
 % This is for wo_hc/80a.mat
-errors =  [];
-N0MRC0a =  [];
-BERMRC0a = [];
+errors =  [3544 4370 1946 1056 334 210];
+N0MRC0a =  [25 24 23 22 21 20];
+BERMRC0a = [0.01018 0.004253 0.001467 0.0004379 9.69e-5 1.53e-5];
 
 % This is for wo_hc/90a.mat
-errors =   [];
-N0MRC10a =  [];
-BERMRC10a = [];
+errors =   [1.142e4 2.04e4 3604 1256 736 322];
+N0MRC10a =  [26 25 24 23 22 21];
+BERMRC10a = [0.01234 0.005502 0.002054 0.0006438 0.0001684 2.812e-5];
