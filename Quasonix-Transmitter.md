@@ -1,4 +1,4 @@
-/* This wiki is to help you transmit using the FPGA
+# This wiki is to help you transmit using the FPGA
 
 **First download the search terminal, it is a small executable**
 
