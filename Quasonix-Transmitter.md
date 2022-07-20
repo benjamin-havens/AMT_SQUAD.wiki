@@ -1,7 +1,7 @@
 /* This wiki is to help you transmit using the FPGA
 
 *First download the search terminal, it is a small executable
-\tGo to https://www.quasonix.com/
+>Go to https://www.quasonix.com/
 >In the search bar search "terminal"
 >tDownload "Receiver and Transmitter Terminal Software"
 
