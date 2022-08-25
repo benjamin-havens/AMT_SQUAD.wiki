@@ -13,3 +13,10 @@
 * CS 0, DS 0, FR 1485, MO 1, VP 30, RF 1
 * If you want to understand what the commands above do look at the Timter t3 multimode digital telemetry transmitter Installation and operation manual
 * If you don't have one the google it
+
+**Load State Machine on FPGA**
+* Open desktop and load state machine of FPGA
+* Open Vivado
+* Use hardware manager
+
+
