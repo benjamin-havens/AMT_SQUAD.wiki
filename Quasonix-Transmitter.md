@@ -15,8 +15,16 @@
 * If you don't have one the google it
 
 **Load State Machine on FPGA**
-* Open desktop and load state machine of FPGA
+* Open desktop and load state machine onto FPGA
 * Open Vivado
 * Use hardware manager
+
+**Receiver**
+* Open up matlab
+* open SDR_Rx.m 
+* Hit run
+* to save type writematrix(*what you want to save*, *path/filename*)
+
+
 
 
