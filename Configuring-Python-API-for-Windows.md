@@ -153,7 +153,7 @@ Another issue we ran into a few times was VS Code selecting the wrong python int
 
 ## 6. Setting Up Gnu Radio Companion (Optional)
 Using the gnu radio companion simplifies the process of transmitting signals and it wasn't particularly difficult to install.
-To do so, run the following lines of code in Ubuntu:
+To do so, run the following lines of code in Ubuntu:<br /><br />
 6.1
 ```
 sudo add-apt-repository ppa:gnuradio/gnuradio-releases-3.9
